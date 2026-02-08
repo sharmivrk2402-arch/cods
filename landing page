@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkillBoost Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f6ff;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+        }
+    
+        .hero-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 35px;
+            background-color: white;
+            color: #dd2476;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;}
+            .hero-btn:hover{
+            transform: translateY(-10px);
+            border: 2px solid #8424dd;
+            box-shadow: 0 18px 35px rgba(221,36,118,0.3);
+            }
+
+        /* Programs Section */
+        .programs {
+            padding: 60px 40px;
+            display: flex;
+            gap: 25px;
+            justify-content: space-between;
+        }
+
+        .program-card {
+            background-color: white;
+            width: 33%;
+            padding: 35px 25px;
+            text-align: center;
+            border-radius: 18px;
+            border: 2px solid transparent;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .program-card h2 {
+            color: #dd2476;
+            margin-bottom: 15px;
+        }
+
+        .program-card p {
+            color: #555;
+            font-size: 15px;
+        }
+
+        /* Hover Effects */
+        .program-card:hover {
+            transform: translateY(-10px);
+            border: 2px solid #dd2476;
+            box-shadow: 0 18px 35px rgba(221,36,118,0.3);
+        }
+
+        .program-card:hover h2 {
+            color: #ff512f;
+        }
+        .features{
+    background:#ffffff;
+    padding:70px 40px;
+    display:flex;
+    gap:25px;
+}
+
+.feature-box{
+    flex:1;
+    background:#f9f9ff;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.feature-box:hover{
+    background:#dd2476;
+    color:white;
+}
+
+/* Testimonials */
+.testimonials{
+    padding:70px 40px;
+    text-align:center;
+}
+
+.test-card{
+    display:inline-block;
+    width:28%;
+    margin:15px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+        /* Vision Section */
+        .vision {
+            background-color: #ffffff;
+            margin: 40px;
+            padding: 45px;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        .vision h2 {
+            color: #ff512f;
+            margin-bottom: 15px;
+        }
+
+        .vision p {
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2b2b2b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header>
+        <h1><i>SKILL BOOST</i></h1>
+        <h1>Upgrade Your Skills Today</h1>
+        <p>Join SkillBoost and gain practical knowledge through interactive and beginner-friendly learning programs.</p>
+        <a href="#" class="hero-btn">Start Learning</a>
+    </header>
+
+    <!-- Programs Section -->
+    <section class="programs">
+        <div class="program-card">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS, and website design concepts to build modern web pages.</p>
+        </div>
+
+        <div class="program-card">
+            <h2>Programming Basics</h2>
+            <p>Understand logic building and coding fundamentals with simple examples.</p>
+        </div>
+
+        <div class="program-card">
+            <h2>Project Practice</h2>
+            <p>Work on mini projects to improve confidence and hands-on experience.</p>
+        </div>
+    </section>
+
+    <section class="features">
+    <div class="feature-box">Beginner Friendly</div>
+    <div class="feature-box">Practical Learning</div>
+    <div class="feature-box">Career Focused</div>
+</section>
+
+<section class="testimonials">
+    <h2>What Students Say</h2>
+    <div class="test-card">“Easy to understand & practical!”</div>
+    <div class="test-card">“Great for beginners.”</div>
+    <div class="test-card">“Helped me build confidence.”</div>
+</section>
+
+
+    <!-- Vision Section -->
+    <section class="vision">
+        <h2>Our Mission</h2>
+        <p>
+            Our mission is to help students gain strong technical foundations
+            through practice, creativity, and real-world projects.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 SkillBoost | Learn • Build • Grow</p>
+    </footer>
+
+</body>
+</html>
